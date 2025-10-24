@@ -1,0 +1,44 @@
+syntax = "proto";
+
+package calculator;
+
+servicce Calculator{
+    rpc hitungluaspersegi (luaspersegirequest) returns (luaspersegiresponse);
+    rpc hitungluaspersegipanjang (luaspersegipanjangrequest) returns (luaspersegipanjangrespons);
+    rpc hitungluassegitiga (luassegitigarequest) returns (luassegitigarequest);
+    rpc hitunglingkaran (luaslingkaranrequest) returns (luaslingkaranrespons);
+}
+
+message luaspersegirequest{
+    int32 a = 1;
+}
+
+message luaspersegiresponse{
+    int32 result = 1;
+}
+
+message luaspersegipanjangrequest(
+    int32 a = 1;
+    int32 b = 2;
+)
+
+message luaspersegipanjangrespons(
+    int32 result = 1;   
+)
+
+message luassegitigarequest(
+    int32 a = 1;
+    int32 b = 2;
+)
+
+message luaspersegiresponse(
+    int32 result = 1;
+)
+
+message luaslingkaranrequest(
+    int32 a = 1;
+)
+
+message luaslingkaranrespons(
+    int32 result = 1;
+)
